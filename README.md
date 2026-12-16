@@ -29,7 +29,7 @@ A fast, zero-background-process Windows desktop utility built in Rust (eframe/eg
 
 ### Option 2: Build from Source
 ```powershell
-git clone https://github.comwindows-app-auditor.git
+git clone https://https://github.com
 cd windows-app-auditor
 cargo build --release
 ```
@@ -49,3 +49,4 @@ The compiled binary will be generated at target\release\app_auditor.exe.
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
